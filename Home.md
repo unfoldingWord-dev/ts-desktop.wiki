@@ -1,1 +1,1 @@
-Welcome to the ts-desktop wiki!
+Want to help develop? You've come to the right place!
