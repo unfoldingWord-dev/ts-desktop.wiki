@@ -9,4 +9,4 @@ This project is comprised of a number of different languages, frameworks, and pl
 You can develop using whatever tools you are comfortable with. However we suggest using [WebStorm](https://www.jetbrains.com/webstorm/).
 
 ##What are the software dependencies?
-You can find a list of all the software requirements in the [README](https://github.com/unfoldingWord-dev/ts-desktop/blob/master/README.md).
+You can find a list of all the software dependencies in the [README](https://github.com/unfoldingWord-dev/ts-desktop/blob/master/README.md).
