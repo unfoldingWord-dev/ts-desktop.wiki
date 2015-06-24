@@ -1,6 +1,9 @@
-Want to help develop? You've come to the right place!
 
-##Code Style
-Working with each other's code can be a pain. To make things easier everyone should follow the same style conventions.
+##I want to contribute
+Thanks! Head over to the [[Contributing]] article.
 
-To make this easy there is (or will be) a lint configuration file in the repo. At the very least you should lint your work before pushing your changes.
+##What languages and frameworks are you using?
+This project is comprised of a number of different languages, frameworks, and platforms. Head over to the [[Languages And Frameworks]] article for a complete list.
+
+##What tools are you using?
+You can develop using whatever tools you are comfortable with. However we suggest using [WebStorm](https://www.jetbrains.com/webstorm/).
