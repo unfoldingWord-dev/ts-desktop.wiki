@@ -10,14 +10,14 @@ This project uses [Git] and [GitHub] to manage all project code and issues. You 
 Contributing is very easy.
 
 1. Fork this repository. See [Fork a repo] for instructions.
-2. Follow the quick start guide in the README.
+2. Follow the quick start guide in the [README].
 3. Use the [git branching model].
 4. Add a feature, fix a bug, or make something awesome.
 5. Push your local branch to your fork.
 6. Create a pull request. See [Creating a pull request](https://help.github.com/articles/creating-a-pull-request/) for instructions.
 
 ##Checklist
-Before you submit your code please check the following. Most of these can be easily determined from the command line. See the README for a list of commands.
+Before you submit your code please check the following. Most of these can be easily determined from the command line. See the [README] for a list of commands.
 
 * All unit tests pass.
 * Your code passes the error check.
@@ -36,3 +36,4 @@ If you are new to git or github all the cloning, branching, and forking can be c
 [Fork a repo]:https://help.github.com/articles/fork-a-repo/
 [Git]:https://git-scm.com/documentation
 [GitHub]:https://help.github.com/
+[README]:https://github.com/unfoldingWord-dev/ts-desktop/blob/master/README.md
