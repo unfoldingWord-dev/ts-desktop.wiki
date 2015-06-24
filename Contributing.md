@@ -1,4 +1,4 @@
-Follow the general rules for [Contributing](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Contributing) first. Then use the checklist below for this repository.
+Follow the general rules for [How to Contribute](https://github.com/unfoldingWord-dev/ts-requirements/wiki/How-to-Contribute) first. Then use the checklist below for this repository.
 
 
 ##Checklist
