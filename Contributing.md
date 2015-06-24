@@ -2,7 +2,7 @@ Follow the general rules for [How to Contribute](https://github.com/unfoldingWor
 
 
 ##Checklist
-Before you submit your code please check the following. Most of these can be easily determined from the command line. See the [README] for a list of commands.
+Before you submit your code please check the following. Most of these can be easily determined from the command line. See the README for a list of commands.
 
 * All unit tests pass.
 * Your code passes the error check.
