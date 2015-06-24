@@ -1,3 +1,4 @@
+This is a list of languages and libraries used in the project.
 
 ##Testing Frameworks
 * [mocha](http://mochajs.org/) Unit testing framework
