@@ -17,3 +17,4 @@ tS desktop is developed using a number of different frameworks and libraries.
 * [Polymer](https://www.polymer-project.org) - For building custom dom elements.
 * [Lo-Dash](https://lodash.com/) - Provides extra functional utilities.
 * [Sizzle](http://sizzlejs.com/) - (maybe - Might be provided by polymer) css selector.
+* [Sass](http://sass-lang.com/) - Make css awesome!
