@@ -12,3 +12,5 @@ Once gulp finished building the files you'll need to combine things together int
 All Operating Systems
 ---
 * zip and name the output `tS_[version]_[win|osx|linux]_x[32|64].zip`
+
+> Note: on windows using 7-zip to zip at ultra compression with the LZMA algorithm produces the best results.
