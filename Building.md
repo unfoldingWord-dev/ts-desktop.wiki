@@ -9,6 +9,10 @@ Once gulp finished building the files you'll need to combine things together int
 * Choose `File Options` and check `Compress Files`
 * Click Process
 
+On Linux
+---
+Eventually we'll distribute the app under a standard package format (such as deb), for now we're just zipping up the directory.
+
 All Operating Systems
 ---
 * zip and name the output `tS_[version]_[win|osx|linux]_x[32|64].zip`
