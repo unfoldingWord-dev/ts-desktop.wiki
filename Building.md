@@ -7,5 +7,8 @@ Once gulp finished building the files you'll need to combine things together int
 * Browse for the Input file and choose the `translationStudio.exe` that gulp generated in `build/translationStudio/win[32|64]/`.
 * Drag and drop the two files (found in the same directory as above) `icudtl.dat` and `nw.pak` onto the Enigma window (use default settings at prompt).
 * Choose `File Options` and check `Compress Files`
-* For the output name the file `tS_[version]_win_x[32|64].zip`
 * Click Process
+
+All Operating Systems
+---
+* For the output zip and name the file `tS_[version]_[win|osx|linux]_x[32|64].zip`
