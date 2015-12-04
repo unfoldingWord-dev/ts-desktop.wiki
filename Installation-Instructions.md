@@ -39,27 +39,27 @@ Install Git
 
 Go to https://git-scm.com/ and download the latest version.
 
-![Download](images/installation-instructions/mac/1.jpg)
+![Download](images/installation-instructions/mac/download.jpg)
 
 Open the downloaded file and run installation package by right-clicking and selecting "open". 
 
-![Open](images/installation-instructions/mac/2.jpg)
+![Open](images/installation-instructions/mac/open-1.jpg)
 
 Select "open" on the dialog box that appears.
 
-![Open](images/installation-instructions/mac/3.jpg)
+![Open](images/installation-instructions/mac/open-2.jpg)
 
 Click "continue"
 
-![Continue](images/installation-instructions/mac/4.jpg)
+![Continue](images/installation-instructions/mac/continue.jpg)
 
 Click "install"
 
-![Install](images/installation-instructions/mac/5.jpg)
+![Install](images/installation-instructions/mac/install.jpg)
 
 When the installer is finished click on the close button and you now have git installed on your computer.
 
-![Close](images/installation-instructions/mac/6.jpg)
+![Close](images/installation-instructions/mac/close.jpg)
 
 
 Install translationStudio
