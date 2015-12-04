@@ -47,15 +47,19 @@ Open the downloaded file and run installation package by right-clicking and sele
 
 Select "open" on the dialog box that appears.
 
+![Open](images/installation-instructions/mac/3.jpg)
+
 Click "continue"
 
-![Continue](images/installation-instructions/mac/3.jpg)
+![Continue](images/installation-instructions/mac/4.jpg)
 
 Click "install"
 
-![Install](images/installation-instructions/mac/4.jpg)
+![Install](images/installation-instructions/mac/5.jpg)
 
 When the installer is finished click on the close button and you now have git installed on your computer.
+
+![Close](images/installation-instructions/mac/6.jpg)
 
 
 Install translationStudio
