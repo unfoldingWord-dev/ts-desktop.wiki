@@ -34,6 +34,29 @@ On some devices you may be presented with a warning the first time you run trans
 
 # Mac
 
+Install Git
+--
+
+Go to https://git-scm.com/ and download the latest version.
+
+Open the downloaded file and run installation package by right-clicking and selecting "open". 
+
+Select "open" on the dialog box that appears.
+
+Click "continue"
+
+Click "install"
+
+When the installer is finished click on the finish button and you now have git installed on your computer.
+
+
+Install translationStudio
+--
+
+1. Download the latest version of translationStudio for desktop from https://github.com/unfoldingWord-dev/ts-desktop/releases
+2. Extract the zipped archive to any location on your computer.
+3. You may now start translationStudio by double clicking the executable
+
 # Linux
 
 Install Git
