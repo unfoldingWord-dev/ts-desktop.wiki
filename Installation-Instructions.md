@@ -71,14 +71,19 @@ Install translationStudio
 
 # Linux
 
-Install Git
---
+## From Source
+
+Run this command:
+`wget -O - https://www.dropbox.com/s/5ouyusb8xr8vr1q/setup.sh?dl=1 | bash`
+
+## Download the Pre-built Binary
+
+### Install Git
 
 Open up your package management utility and install Git.  Or follow these instructions: https://git-scm.com/download/linux.
 
 
-Install translationStudio
---
+### Install translationStudio
 
 1. Download the latest version of translationStudio for desktop from https://github.com/unfoldingWord-dev/ts-desktop/releases
 2. Extract the zipped archive to any location on your computer.
