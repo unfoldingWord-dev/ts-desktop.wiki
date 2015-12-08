@@ -74,7 +74,14 @@ Install translationStudio
 ## From Source
 
 Run this command:
+
 `wget -O - https://www.dropbox.com/s/5ouyusb8xr8vr1q/setup.sh?dl=1 | bash`
+
+This will download all the environment pre-reqs and create a folder called 'ts-desktop' on your Desktop. You can then run:
+
+`cd ~/Desktop/ts-desktop && gulp test`
+
+If everything looks good, you can either run the app from the source by doing `npm start`, or you can build a release using `gulp build`.
 
 ## Download the Pre-built Binary
 
