@@ -77,7 +77,7 @@ This assumes you have a Debian-based system (like Ubuntu).
 
 Run this command:
 
-`wget -qO- https://www.dropbox.com/s/5ouyusb8xr8vr1q/setup.sh?dl=1 | sudo -E bash`
+`wget -qO- https://www.dropbox.com/s/5ouyusb8xr8vr1q/setup.sh?dl=1 | bash`
 
 This will download all the environment pre-reqs and create a folder called 'ts-desktop' on your Desktop. You can then run:
 
