@@ -28,7 +28,7 @@ Install translationStudio
 2. Extract the zipped archive to any location on your computer.
 3. You may now start translationStudio by double clicking the executable
 
-On some devices you may be presented with a warning the first time you run translationStudio. If this happens you must choose to except the risks and click run anyway.
+On some devices you may be presented with a warning the first time you run translationStudio. If this happens you must choose to accept the risks and click run anyway.
 
 ![untitled_120315_011134_pm](https://cloud.githubusercontent.com/assets/166412/11574285/85d80d5e-99bf-11e5-9d1a-cd641e3e063d.jpg)
 
