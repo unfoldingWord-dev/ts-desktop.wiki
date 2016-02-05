@@ -1,4 +1,4 @@
-###Installation Instructions
+##Installation Instructions
 Downloaded the app and want some instructions on how to install it?
 Check out [[Installation Instructions]].
 
