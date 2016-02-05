@@ -10,3 +10,6 @@ You can develop using whatever tools you are comfortable with. However we sugges
 
 ##What are the software dependencies?
 You can find a list of all the software dependencies in the [README](https://github.com/unfoldingWord-dev/ts-desktop/blob/master/README.md).
+
+###Installation Instructions
+Check out [[Installation Instructions]]
