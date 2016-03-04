@@ -1,4 +1,9 @@
-##Installation Instructions
+## Version 4+ Installation Instructions
+
+tS Desktop version 4 and later has a self-contained installation for Windows, just download the latest from https://github.com/unfoldingWord-dev/ts-desktop/releases.
+
+
+## Version 3 Installation Instructions
 Downloaded the app and want some instructions on how to install it?
 Check out [[Installation Instructions]].
 
